@@ -135,7 +135,7 @@ elif default_csv.exists():
     df = load_and_clean_data(default_csv)
 else:
     is_demo = True
-    df = load_and_clean_data(generate_demo_dataset())
+    df = generate_demo_dataset()
 
 target_col = st.sidebar.selectbox("Forecast Target", ["Sales Count", "Redemption Count"])
 horizon_label = st.sidebar.selectbox("Forecast Horizon", list(HORIZON_MAP.keys()))
